@@ -5,7 +5,7 @@ public class Car extends Vehicle {
 //    constructor
     public Car() {
         super("Toyota");
-        System.out.println("This is a Car ");
+        System.out.println("This is a Car for my gf ");
     }
 // method
     public void show(){
